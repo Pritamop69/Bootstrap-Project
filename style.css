@@ -1,0 +1,531 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --brand-brown: #5d3a32;
+  --muted-beige: #efe6e2;
+  --light-bg: #f5f2ef;
+}
+
+body {
+  font-family: "BodoniFLF", serif;
+  color: #222;
+  background: #fff;
+  line-height: 1.45;
+}
+
+/* Promo strip */
+.promo-strip {
+  background: var(--brand-brown);
+  color: var(--muted-beige);
+  font-size: 0.85rem;
+}
+
+.promo-link {
+  color: var(--muted-beige);
+  text-decoration: underline;
+  font-weight: 600;
+}
+
+/* NAV */
+.navbar {
+  padding: .8rem 0;
+}
+
+.nav-logo {
+  width: 58px;
+  height: auto;
+}
+
+.nav-menu .nav-link {
+  padding-left: 22px;
+  padding-right: 22px;
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #2b2b2b;
+}
+
+.nav-menu .nav-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* HERO / BANNER */
+.hero-banner {
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-img {
+  height: 520px;
+  object-fit: cover;
+  display: block;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  color: #fff;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
+  pointer-events: none;
+}
+
+.hero-cta {
+  padding: 10px 34px;
+  font-size: 12px;
+  font-weight: 450;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #0c0c0c;
+  background-color: #edeceb;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 2px;
+  text-decoration: none;
+  display: inline-block;
+
+}
+
+/* About Section */
+.about-section {
+  background: #fff;
+  color: #000000;
+  text-transform: capitalize;
+}
+
+.section-small {
+  font-size: 18px;
+  align-items: center;
+  font-family: "BodoniFLF", serif;
+  width: 100%;
+  letter-spacing: 2px;
+  color: #000000;
+  margin-bottom: 20px;
+  margin-top: 6px;
+}
+
+.shop-btn {
+  background: #5d3a32;
+  color: #ffffff;
+  padding: 8px 22px;
+  font-size: 0.75rem;
+  font-weight: 490;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  border: none;
+  border-radius: 2px;
+  text-decoration: none;
+  display: inline-block;
+}
+.shop-btn:hover{
+  background: #69423a;
+}
+.section-heading {
+  font-family: "BodoniFLF", serif;
+  font-size: 27px;
+  color: rgba(100, 65, 53, 1);
+  font-weight: 500;
+}
+
+.section-heading-sm {
+  font-family: "BodoniFLF", serif;
+  font-size: 22px;
+  color: #6b4f48;
+}
+
+/* Images in about */
+.about-left {
+  width: 95%;
+  border-radius: 4px;
+}
+
+.about-right {
+  width: 100%;
+  border-radius: 4px;
+}
+
+/* Categories */
+.categories-section {
+  background: none;
+}
+
+.category-card {
+  margin-top: 20px;
+  background: transparent;
+  color: #4d3a34;
+  width: 210px;
+  margin-bottom: 30px;
+  display: block;
+}
+
+.category-card img {
+  width: 150px;
+}
+
+.categories-row {
+  max-width: 1280px;
+}
+.cat-label {
+  margin-top: 12px;
+  font-size: 18px;
+  letter-spacing: 0;
+  font-weight: 490;
+  font-family: "BodoniFLF", serif;
+  color: #100e0e;
+  text-transform: uppercase;
+}
+
+.col-lg-1-7 {
+  flex: 0 0 calc(100% / 7);
+  max-width: calc(100% / 7);
+}
+
+.cat-icon {
+  width: 90px;
+  height: auto;
+}
+
+/* New Arrivals */
+.products-section {
+  padding: 30px;
+  margin-top: 10px;
+}
+
+.section-arrival {
+  font-size: 18px;
+  align-items: center;
+  font-family: "BodoniFLF", serif;
+  width: 100%;
+  letter-spacing: 2px;
+  color: #000000;
+  margin-bottom: 20px;
+  margin-top: 6px;
+}
+
+.section-title {
+  font-family: "BodoniFLF", serif;
+  font-size: 27px;
+  color: #6b4f48;
+  font-weight: 500;
+}
+
+.product-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto
+}
+
+.product-name {
+  margin-top: 20px;
+  font-size: 18px;
+  font-weight: 500;
+  font-family: "BodoniFLF", serif;
+  margin-bottom: 4px;
+  text-transform: uppercase;
+  color: rgba(99, 16, 21, 1);
+  line-height: 25px;
+}
+
+.product-price {
+  font-family: "BodoniFLF", serif;
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 28px;
+  color: rgba(0, 0, 0, 1);
+}
+
+/* Products */
+.available-products {
+  padding: 30px;
+}
+
+.section-product {
+  font-size: 18px;
+  align-items: center;
+  font-family: "BodoniFLF", serif;
+  letter-spacing: 3%;
+  color: #000000;
+
+}
+
+.section-label {
+  font-family: "BodoniFLF", serif;
+  font-size: 27px;
+  color: #6b4f48;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+.product-card h6 {
+  font-family: "BodoniFLF", serif;
+  font-weight: 500;
+  line-height: 28px;
+  margin-top: 18px;
+  font-size: 20px;
+  color: rgba(0, 0, 0, 1);
+}
+
+.product-card p {
+  font-size: 14px;
+  font-family: "BodoniFLF", serif;
+  line-height: 28px;
+  color: rgba(0, 0, 0, 1);
+}
+
+/* Sale Section / Deals */
+.sale-section {
+  min-height: 90vh;
+}
+/* Left Image */
+.sale-image {
+  background-image: url("../images/Sale\ Image.png");
+  background-size: cover;
+  background-position: center;
+  min-height: 90vh;
+}
+/* Right Content */
+.sale-content {
+  background-color: rgba(100, 65, 53, 1);
+  padding: 60px;
+  min-height: 90vh;
+}
+.content-inner {
+  max-width: 503px;
+  height: 351px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  margin-left: 55px;
+}
+.sale-tag {
+  font-family: "DM Sans";
+  font-weight: 500;
+  font-style: medium;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 3%;
+  color: rgba(194, 172, 147, 1);
+  margin-bottom: 20px;
+}
+.sale-title {
+  font-family: "BodoniFLF", Sans;
+  font-weight: 500;
+  font-size: 48px;
+  letter-spacing: 0;
+  line-height: 100%;
+  color: rgba(255, 255, 255, 1);
+  margin-bottom: 24px;
+}
+.sale-text {
+  font-size: 18px;
+  font-family: "DM Sans";
+  line-height: 28px;
+  color: rgba(255, 255, 255, 1);
+  margin-bottom: 32px;
+}
+.sale-btn {
+  background-color: rgba(234, 233, 228, 1);
+  color: #6f4a3a;
+  padding: 10px 20px 10px 20px;
+  font-size: 16px;
+  font-style: medium;
+  letter-spacing: 3%;
+  line-height: 100%;
+  font-weight: 500;
+  text-decoration: none;
+}
+.sale-btn:hover {
+  background-color: #ffffff;
+  color: #6f4a3a;
+}
+
+/* Testimonials */
+.testimonials {
+  background-color: rgba(234, 233, 228, 1);
+  padding: 90px;
+}
+.section-tag {
+  font-size: 18px;
+  align-items: center;
+  font-family: "BodoniFLF", serif;
+  width: 100%;
+  letter-spacing: 2px;
+  color: #000000;
+  margin-bottom: 15px;
+  margin-top: 5px;
+}
+.section-line {
+  font-family: "BodoniFLF", serif;
+  font-size: 27px;
+  color: rgba(100, 65, 53, 1);
+  font-weight: 500;
+}
+.testimonial-card {
+  background: rgba(255, 255, 255, 1);
+  padding: 30px;
+  height: 235px;
+  display: flex;
+  flex-direction:column;
+  justify-content: space-between;
+}
+.testimonials-card.blur {
+  background: linear-gradient(to right rgba(255, 255, 255, 1) rgba(255, 255, 255, 1) rgba(234, 233, 228, 1));
+  height: 316px;
+  padding: 80px;
+  gap: 10px;
+}
+.testimonial-card.clear {
+  height: 316px;
+  padding: 80px;
+  gap: 10px;
+}
+.testimonial-text {
+  font-family: "DM Sans";
+  letter-spacing: -1;
+  font-size: 18px;
+  line-height: 28px;
+  font-weight: 400;
+  color: rgba(0, 0, 0, 1);
+}
+.testimonial-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.user {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.user img {
+  width: 70px;
+  height: 70px;
+  border-radius: 95px;
+  object-fit: cover;
+}
+.user h6 {
+  font-family: "BodoniFLF", serif;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 28px;
+  font-style: normal;
+}
+.user span {
+  font-family: "DM Sans";
+  font-size: 18px;
+  line-height: 28px;
+  letter-spacing: -1;
+  font-weight: 400;
+  color: rgba(0, 0, 0, 1);
+}
+
+/* Footer */
+.footer-top {
+  background: rgba(100, 65, 53, 1);
+  color: #e6d9d5;
+}
+.footer-bottom {
+  margin-top: 20px;
+  font-size: 20px;
+  color: rgba(255, 255, 255, 0.65);
+}
+.footer-bottom .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 120;
+  padding-right: 120;
+  padding-bottom: 50;
+  padding-left: 120;
+}
+.footer-title {
+  font-family: "BodoniFLF", serif;
+  font-size: 20px;
+  letter-spacing: 0%;
+  margin-top: 70px;
+  color: rgba(255, 255, 255, 0.9);
+}
+.footer-links p {
+  margin: 0.4rem 0;
+  color: #d1bfb8;
+  font-size: 0.95rem;
+}
+.col-6 p {
+  font-family: "DM Sans";
+  font-style: normal;
+  font-size: 18px;
+  line-height: 28px;
+  letter-spacing: -1%;
+}
+.footer-logo {
+  width: 90px;
+}
+
+.footer-plant {
+  width: 70px;
+}
+
+/* Subscribe Bar */
+.subscribe-bar {
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 2px;
+  justify-content: space-between;
+  padding: 80px;
+  min-height: auto;
+  width: 1415px;
+}
+
+.subscribe-bar h3 {
+  color: #efe6e2;
+  font-family: "BodoniFLF", serif;
+  font-size: 48px;
+}
+
+.subscribe-form .form-control {
+  background: #efe6e2;
+  border: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+  color: #efe6e2;
+  width: 320px;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.subscribe-form .form-control:focus {
+  border-bottom-color: rgba(255, 255, 255, 0.45);
+}
+
+.subscribe-btn {
+  width: 45px;
+  height: 45px;
+  background: rgba(229, 226, 226, 0.15);
+  border-radius: 50%;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #efe6e2;
+  font-size: 1.1rem;
+  padding: 0;
+}
+
+.email-input {
+  width: 350px;
+  font-size: 18px;
+  background: fixed;
+  border: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.637);
+  color: #ffffff;
+  font-size: 0.95rem;
+  box-shadow: none;
+  outline: none;
+}
+
+.email-input::placeholder {
+  color: rgba(255, 255, 255, 0.9);
+  opacity: 1;
+}

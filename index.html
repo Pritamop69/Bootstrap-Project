@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Project</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="promo-strip text-center py-1">
+            <small>FALL FOR IT. <a href="#" class="promo-link">SHOP THE NEW FALL COLLECTION</a></small>
+        </div>
+
+        <!-- Navbar -->
+        <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom">
+            <div class="container">
+                <a class="navbar-brand d-flex align-items-center" href="#">
+                    <img src="./images/Opal Street Collective Logo 1.png" alt="logo" class="nav-logo" width="60px">
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                    aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="mainNav">
+                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0 nav-menu">
+                        <li class="nav-item"><a class="nav-link active" href="#">HOME</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">NEW!</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">HOME DÉCOR</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">DINING & ENTERTAINMENT</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">BED & BATH</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">SALE</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">INSPIRATION</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">OUR STORY</a></li>
+                    </ul>
+
+                    <div class="nav-icons d-flex gap-3">
+                        <img src="./images/shopping-basket-01.png" alt="search" width="56px" height="32.5px">
+                        <img src="./images/heart.png" alt="wishlist" width="64px" height="34px">
+                        <img src="./images/user.png" alt="account" width="64px" height="34px">
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Banner -->
+    <header class="hero-banner">
+        <img src="./images/HERO SECTION.png" alt="hero" class="img-fluid w-100 hero-img">
+        <div class="hero-overlay d-flex flex-column justify-content-center align-items-center text-center">
+        </div>
+    </header>
+
+    <main>
+        <!-- About Section -->
+        <section class="about-section py-5">
+            <div class="container">
+                <div class="row align-items-center gy-4">
+                    <div class="col-lg-6">
+                        <img src="./images/left image.png" alt="about left" class="img-fluid about-left">
+                        <p class="about-text mt-3">Lorem ipsum dolor sit amet consectetur. Nisi vel eleifend ac felis et
+                            sem
+                            ut libero. Vel etiam amet nec semper ullamcorper eu. Egestas diam arcu libero proin pretium
+                            egeta penatibus amet.</p>
+                        <a href="#" class="shop-btn">SHOP NOW</a>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <h6 class="section-small">ABOUT US</h6>
+                        <h2 class="section-heading">CRAFTSMANSHIP &<br> SUSTAINABILITY</h2>
+                        <img src="./images/right image.png" alt="about right" class="img-fluid about-right mt-3">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories -->
+        <section class="categories-section py-5">
+            <div class="container text-center">
+                <p class="section-small">CATEGORIES</p>
+                <h3 class="section-heading">SHOP BY CATEGORIES</h3>
+
+                <div class="d-flex justify-content-between align-items-start categories-row">
+
+                    <!-- Category Items -->
+                    <div class="col-6 col-sm-4 col-md-3 col-lg-1-7">
+                        <div class="category-card p-3">
+                            <img src="./images/sofa.png" alt="sofa" class="cat-icon mb-2">
+                            <div class="cat-label">SOFA</div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-sm-4 col-md-3 col-lg-1-7">
+                        <div class="category-card p-3">
+                            <img src="./images/chair.png" alt="chair" class="cat-icon mb-2">
+                            <div class="cat-label">CHAIR</div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-sm-4 col-md-3 col-lg-1-7">
+                        <div class="category-card p-3">
+                            <img src="./images/dinning table.png" alt="dining table" class="cat-icon mb-2">
+                            <div class="cat-label">DINING TABLE</div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-sm-4 col-md-3 col-lg-1-7">
+                        <div class="category-card p-3">
+                            <img src="./images/lights.png" alt="lights" class="cat-icon mb-2">
+                            <div class="cat-label">LIGHTS</div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-sm-4 col-md-3 col-lg-1-7">
+                        <div class="category-card p-3">
+                            <img src="./images/beds.png" alt="beds" class="cat-icon mb-2">
+                            <div class="cat-label">BEDS</div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-sm-4 col-md-3 col-lg-1-7">
+                        <div class="category-card p-3">
+                            <img src="./images/tea tables.png" alt="tea tables" class="cat-icon mb-2">
+                            <div class="cat-label">TEA TABLES</div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-sm-4 col-md-3 col-lg-1-7">
+                        <div class="category-card p-3">
+                            <img src="./images/decor.png" alt="decor" class="cat-icon mb-2">
+                            <div class="cat-label">DECOR</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- New Arrivals -->
+        <section class="products-section">
+            <div class="container text-center">
+
+                <p class="section-arrival">NEW ARRIVALS</p>
+                <h2 class="section-title">LET'S LOOK AT SOME FRESH COLLECTIONS</h2>
+
+                <div class="row mt-4 g-2 row-cols-md-5 justify-content-center">
+
+                    <!-- New Arrivals Items -->
+                    <div class="col-md-2">
+                        <div class="product-card">
+                            <img src="./images/NA IMG1.png" class="img-fluid" alt="chair">
+                            <p class="product-name">WOODEN CHAIR</p>
+                            <p class="product-price">$56.00</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-2">
+                        <div class="product-card">
+                            <img src="./images/NA IMG2.png" class="img-fluid" alt="ceramics">
+                            <p class="product-name">CERAMICS</p>
+                            <p class="product-price">$56.00</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-2">
+                        <div class="product-card">
+                            <img src="./images/NA IMG3.png" class="img-fluid" alt="lamps">
+                            <p class="product-name">HOME LIGHT</p>
+                            <p class="product-price">$56.00</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-2">
+                        <div class="product-card">
+                            <img src="./images/NA IMG4.png" class="img-fluid" alt="sofa bed">
+                            <p class="product-name">SOFA BED</p>
+                            <p class="product-price">$56.00</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-2">
+                        <div class="product-card">
+                            <img src="./images/NA IMG5.png" class="img-fluid" alt="table">
+                            <p class="product-name">WOODEN TABLE</p>
+                            <p class="product-price">$56.00</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products Section -->
+        <section class="available-products">
+            <div class="container text-center">
+
+                <p class="section-product">PRODUCTS</p>
+                <h2 class="section-label">YOU MAY ALSO LIKE</h2>
+
+                <div class="row justify-content-center g-4">
+
+                    <div class="col-md-3 product-card">
+                        <img src="./images/Product Bed.png" alt="Bed">
+                        <h6>BED</h6>
+                        <p>$220</p>
+                    </div>
+
+                    <div class="col-md-3 product-card">
+                        <img src="./images/Product Vase.png" alt="Vase">
+                        <h6>VASE</h6>
+                        <p>$110</p>
+                    </div>
+
+                    <div class="col-md-3 product-card">
+                        <img src="./images/Product Elegant Chair.png" alt="Elegant Armchair">
+                        <h6>ELEGANT ARMCHAIR</h6>
+                        <p>$220</p>
+                    </div>
+
+                    <div class="col-md-3 product-card">
+                        <img src="./images/Product Mirror.png" alt="Mirror">
+                        <h6>MIRROR</h6>
+                        <p>$220</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Deals Today -->
+        <section class="sale-section">
+            <div class="container-fluid">
+                <div class="row gy-1">
+
+                    <!-- Left Image -->
+                    <div class="col-lg-7 sale-image"></div>
+
+                    <!-- Right Content -->
+                    <div class="col-lg-5 sale-content d-flex align-items-center">
+                        <div class="content-inner">
+
+                            <p class="sale-tag">DEALS TODAY</p>
+
+                            <h1 class="sale-title">
+                                END OF SEASON SALE<br>
+                                UPTO 50% OFF
+                            </h1>
+
+                            <p class="sale-text">
+                                Lorem Ipsum Dolor Sit Amet Consectetur. Diam Porttitor Faucibus
+                                Consectetur Nisi Sed Faucibus Pellentesque Nulla Sagittis.
+                                Placerat Enim Velit Ut.
+                            </p>
+
+                            <a href="#" class="sale-btn">EXPLORE PRODUCTS</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="testimonials">
+            <div class="container text-center">
+
+                <p class="section-tag">TESTIMONIALS</p>
+                <h2 class="section-line">VOICES FROM OUR CUSTOMERS</h2>
+
+                <div class="row justify-content-center align-items-center g-4 mt-5">
+
+                    <!-- Left Card -->
+                    <div class="col-lg-3">
+                        <div class="testimonial-card blur">
+                            <p class="testimonial-text">
+                                “Lorem Ipsum Dolor Sit Amet Consectetur. Tincidunt Lorem Porttitor
+                                Erat Tincidunt Suspendisse.”
+                            </p>
+                            <div class="rating">
+                                <img src="./images/Rating.png" alt="five stars">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Middle / Center Card -->
+                    <div class="col-lg-6">
+                        <div class="testimonial-card clear">
+                            <p class="testimonial-text">
+                                “Lorem Ipsum Dolor Sit Amet Consectetur. Tincidunt Lorem Porttitor
+                                Erat Tincidunt Suspendisse. Mauris Fringilla Tellus Vitae
+                                Elementum Lorem.”
+                            </p>
+                            <div class="testimonial-footer">
+                                <div class="user">
+                                    <img src="./images/User1.png" alt="User">
+                                    <div>
+                                        <h6>MAX COLLINS</h6>
+                                        <span>Indonesia</span>
+                                    </div>
+                                </div>
+                                <div class="rating">
+                                    <img src="./images/Rating.png" alt="stars">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Card -->
+                    <div class="col-lg-3">
+                        <div class="testimonial-card blur">
+                            <p class="testimonial-text">
+                                “Lorem Ipsum Dolor Sit Amet Consectetur. Tincidunt Lorem Porttitor
+                                Erat Tincidunt Suspendisse.”
+                            </p>
+                            <div class="testimonial-footer">
+                                <div class="user">
+                                    <img src="./images/User2.png" alt="User">
+                                    <div>
+                                        <h6>MAX COLLINS</h6>
+                                        <span>Indonesia</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <footer class="footer mt-5">
+            <div class="container-fluid footer-top px-5 py-5">
+
+                <div class="row align-items-start footer-row">
+
+                    <!-- LEFT LINKS -->
+                    <div class="col-md-4 footer-col footer-links text-start">
+                        <h6 class="footer-title">USEFUL LINKS</h6>
+                        <div class="row">
+                            <div class="col-6">
+                                <p>Home</p>
+                                <p>About Us</p>
+                                <p>Contact Us</p>
+                            </div>
+
+                            <div class="col-6">
+                                <p>Shop</p>
+                                <p>Track Orders</p>
+                                <p>Terms Of Services</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CENTER LOGO + PLANT -->
+                    <div class="col-md-4 footer-col footer-center text-center">
+                        <img src="./images/Opal Street Collective Logo 2.png" class="footer-logo mb-3" alt="Logo">
+                        <br>
+                        <img src="./images/leaf.png" class="footer-plant mb-3" alt="plant">
+                    </div>
+
+                    <!-- RIGHT SOCIAL LINKS -->
+                    <div class="col-md-4 footer-col footer-links text-start">
+                        <h6 class="footer-title">FOLLOW US ON:</h6>
+
+                        <div class="row">
+                            <div class="col-6">
+                                <p>Facebook</p>
+                                <p>Instagram</p>
+                                <p>Pinterest</p>
+                            </div>
+
+                            <div class="col-6">
+                                <p>YouTube</p>
+                                <p>Twitter</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- SUBSCRIBE SECTION -->
+                    <div class="row mt-4">
+                        <div class="col-12">
+                            <div class="subscribe-bar d-flex align-items-center justify-content-between p-5">
+                                <h3 class="mb-0">JOIN US NOW</h3>
+
+                                <form class="d-flex align-items-center subscribe-form" onsubmit="return false;">
+                                    <input class="email-input me-4" type="email" placeholder="Enter Your Email Address">
+
+                                    <button class="subscribe-btn" type="submit">
+                                        <i class="bi bi-send-fill"></i>
+                                    </button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- BOTTOM BAR -->
+                <div class="container-fluid footer-bottom px-5 py-3 d-flex justify-content-between align-items-center">
+                    <div class="small text-start">Copyright © 2025 OPAL STREET COLLECTIVE. All Rights Reserved</div>
+                    <div class="small text-end">
+                        <span class="me-3">License</span>
+                        <span>Privacy Policy</span>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
